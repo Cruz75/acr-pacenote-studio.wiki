@@ -1,0 +1,1 @@
+ACR Pacenote Studio is an unofficial, free mod. It is not made or endorsed by the makers or publisher of Assetto Corsa Rally. Licence: [PolyForm Noncommercial 1.0.0](https://github.com/Cruz75/acr-pacenote-studio/blob/main/LICENSE.md). If it helps you, you can [support it on Ko-fi](https://ko-fi.com/cruz75) — optional, it unlocks nothing.
